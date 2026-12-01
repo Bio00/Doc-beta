@@ -4,7 +4,7 @@ App per Mac per i soci di **Doc Servizi**: calendario, conteggi, nota riepilogat
 
 ## Requisiti
 - macOS 26 (Tahoe) o successivo
-- Mac con chip Apple (M1 o successivi)
+- Mac con chip Apple **o** Intel (dalla versione 0.9.1). Sui Mac Intel serve comunque macOS 26: va bene solo per i modelli che lo supportano.
 
 ## Installazione
 1. Scarica **Doc.zip** dall'[ultima release](https://github.com/Bio00/Doc-beta/releases/latest) e aprilo: compare **Doc.app**.
